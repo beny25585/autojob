@@ -1,0 +1,28 @@
+{
+  "greenhouse": [
+    "nvidia",
+    "marvell",
+    "qualcomm",
+    "broadcom",
+    "mobileye",
+    "solaredge",
+    "innoviz"
+  ],
+  "lever": [
+    "vayyar"
+  ],
+  "workday": [
+    {
+      "name": "Intel",
+      "url": "https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/jobs"
+    },
+    {
+      "name": "Apple",
+      "url": "https://apple.wd1.myworkdayjobs.com/wday/cxs/apple/jobs"
+    },
+    {
+      "name": "Elbit",
+      "url": "https://elbitsystems.wd1.myworkdayjobs.com/wday/cxs/elbitsystems/careers/jobs"
+    }
+  ]
+}
